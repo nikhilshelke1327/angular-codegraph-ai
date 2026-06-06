@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Neo4j",
+      "type": "shell",
+      "command": "docker start neo4j-codegraph",
+      "presentation": { "reveal": "silent" }
+    },
+    {
+      "label": "Start Ollama",
+      "type": "shell",
+      "command": "ollama serve",
+      "isBackground": true,
+      "presentation": { "reveal": "silent" }
+    },
+    {
+      "label": "Start everything",
+      "dependsOn": ["Start Neo4j", "Start Ollama"],
+      "dependsOrder": "parallel"
+    }
+  ]
+}

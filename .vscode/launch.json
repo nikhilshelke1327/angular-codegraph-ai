@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start web server",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["main:app", "--reload", "--port", "8000"],
+      "jinja": true,
+      "justMyCode": true
+    },
+    {
+      "name": "Run parser",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/parser/angular_parser.py",
+      "justMyCode": true
+    },
+    {
+      "name": "Run AI agent (terminal)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/ai/agent.py",
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}
