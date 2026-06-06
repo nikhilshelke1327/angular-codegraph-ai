@@ -7,3 +7,4 @@ static/vis-network.min.js
 static/marked.min.js
 *.map
 *.pyc
+.env
